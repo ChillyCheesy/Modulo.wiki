@@ -7,5 +7,5 @@
 
 ---
 ## See sections:
-* [Getting Started](https://https://github.com/ChillyCheesy/Modulo/wiki/GettingStarted)
+* [Getting Started](https://github.com/ChillyCheesy/Modulo/wiki/GettingStarted)
 
